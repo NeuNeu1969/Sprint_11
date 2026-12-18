@@ -1,0 +1,7 @@
+BASE_URL = "https://qa-desk.education-services.ru/api"
+SIGNUP_ENDPOINT = BASE_URL + "/signup"
+SIGNIN_ENDPOINT = BASE_URL + "/signin"
+CREATE_LISTING_ENDPOINT = BASE_URL + "/create-listing"
+UPDATE_LISTING_ENDPOINT = BASE_URL + "/update-offer/"
+LISTING_ENDPOINT = BASE_URL + "/listings/"
+OWN_LISTINGS_ENDPOINT = BASE_URL + "/profile/listings/1"
